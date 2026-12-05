@@ -5,6 +5,12 @@
 
 Production remote MCP server by Sayod 111 providing pure Async HTTP/2 commercial data extraction and diagnostics for Claude, ChatGPT, Cursor, VS Code, Clay, n8n, and Make workflows. Apify authentication and usage charges may apply.
 
+## Storefront catalog prices
+
+For product IDs, variants, prices and source URLs, start with the [ten-product catalog task](https://apify.com/sayod111/shopify-catalog-pricing-scraper/examples/authorized-store-catalog-ten-products). Enter one authorized Shopify or WooCommerce storefront. Apify bills the customer's account. The saved task pins build 3.6.1, disables contact enrichment and sets a USD 0.025 maximum event charge per run.
+
+The [catalog-only MCP connection](https://mcp.apify.com/?tools=sayod111/shopify-catalog-pricing-scraper) selects the Actor directly. Supply the catalog input from the task and set execution limits explicitly when calling the Actor.
+
 ## Remote MCP Endpoint (Streamable HTTP)
 
 https://mcp.apify.com/?tools=sayod111/commercepulse-pro,sayod111/b2b-revenue-lead-enricher-mcp,sayod111/b2b-hiring-intent-ats-mcp
